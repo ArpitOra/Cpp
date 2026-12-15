@@ -1,4 +1,4 @@
-//Wap to use size of operator.
+//WAP(Write A Program) to use size of operator.
 
 #include <iostream>
 using namespace std;
